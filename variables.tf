@@ -16,5 +16,5 @@ variable "wing_name" {
 
 variable "guests" {
   type        = list(string)
-  description = "The number of pets staying in this wing"
+  description = "List of pet guest names staying in this wing"
 }
