@@ -19,8 +19,9 @@ locals {
   wing_slug = replace(lower(var.wing_name), " ", "-")
 
   tags = {
-    owner = var.owner
-    wing  = local.wing_slug
+    owner      = var.owner
+    wing       = local.wing_slug
+    cleaned_by = "sara"
   }
 }
 
